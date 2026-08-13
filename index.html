@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashbal Shaikh — Security Engineering, SOC &amp; AI Security</title>
+<meta name="description" content="Cybersecurity student, detection engineer and AI trainer — Windows persistence detection, SOAR automation, log correlation, LLM red-teaming and SOC tooling.">
+<meta name="author" content="Ashbal Shaikh">
+<meta name="theme-color" content="#0e0b09">
+<link rel="canonical" href="https://sheikhashbal.github.io/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ashbal Shaikh — Security Engineering, SOC &amp; AI Security">
+<meta property="og:description" content="Cybersecurity student, detection engineer and AI trainer — Windows persistence detection, SOAR automation, log correlation, LLM red-teaming and SOC tooling.">
+<meta property="og:url" content="https://sheikhashbal.github.io/">
+<!-- [placeholder] add a 1200x630 preview image named og-image.png next to index.html -->
+<meta property="og:image" content="https://sheikhashbal.github.io/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230e0b09'/><text x='16' y='23' font-size='16' font-family='monospace' font-weight='700' fill='%23ff8a3d' text-anchor='middle'>&gt;_</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className += ' js';</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Primary">
+    <a class="brand" href="#hero"><span class="brand-mark" aria-hidden="true">&gt;_</span>Ashbal Shaikh</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certs">Certs</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+
+    <div class="hero-copy">
+      <p class="eyebrow">$ whoami</p>
+      <h1>Ashbal<span class="h1-accent">Shaikh</span></h1>
+
+      <p class="role-line">
+        <span class="role-typed" id="role-typed" aria-hidden="true"><span id="role-text">Cybersecurity Student</span><span class="caret"></span></span>
+        <span class="sr-only">Cybersecurity Student, Digital Forensics Enthusiast, SIEM Engineer, CTF Player, Threat Intelligence Analyst, AI Trainer and Data Labeler, Detection Engineer</span>
+      </p>
+
+      <p class="specialty-line">SOC &amp; Network Security · Ethical Hacking · Detection Engineering · LLM/AI Security</p>
+
+      <p class="lede">
+        Final-year BS Cybersecurity student at Mehran University of Engineering &amp; Technology,
+        Jamshoro. I write detection tooling in Python and ship it with a test suite behind it —
+        and I train AI systems to reason better about how security tooling fails.
+      </p>
+
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#projects">View Projects</a>
+        <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        <!-- [placeholder] drop your CV PDF next to index.html and keep this filename, or update the href -->
+        <a class="btn btn-ghost btn-icon" href="cv-ashbal-shaikh.pdf" download>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg>
+          Download CV
+        </a>
+      </div>
+
+      <dl class="stats" aria-label="At a glance">
+        <div class="stat"><dd><span class="count" data-to="8">8</span></dd><dt>Projects</dt></div>
+        <div class="stat"><dd><span class="count" data-to="8">8</span><span class="stat-plus">+</span></dd><dt>CTF Events</dt></div>
+        <div class="stat"><dd><span class="count" data-to="10">10</span><span class="stat-plus">+</span></dd><dt>Certifications</dt></div>
+      </dl>
+    </div>
+
+    <div class="hero-side">
+      <div class="avatar-wrap">
+        <div class="avatar-ring" aria-hidden="true"></div>
+        <img src="Photo.jpeg" alt="Ashbal Shaikh" class="avatar-photo">
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section section-alt" id="about">
+  <div class="wrap">
+    <p class="eyebrow reveal">// about</p>
+    <h2 class="section-title reveal">About Me</h2>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>
+          I'm a final-year <strong>BS Cybersecurity</strong> student at
+          <strong>Mehran University of Engineering &amp; Technology, Jamshoro</strong>, leading a
+          3-person final-year project team. My foundation is defensive — SOC workflows, log
+          analysis, threat detection, incident response — with ethical hacking on the other side of
+          the desk so I understand what the alerts are actually describing.
+        </p>
+        <p>
+          What I care about most is the part after the idea: making a tool that actually runs on
+          someone else's machine, handles bad input, and has tests proving it does what the README
+          claims. Most of what I've built is Python security tooling — a Windows persistence
+          detector that produces forensic reports, a SOAR automation pipeline, a log correlation
+          engine, an LLM red-teaming platform, and a defense firewall for AI agents. My current
+          final-year project, <strong>ProvSOC</strong>, is a provenance-aware defense against
+          log-substrate prompt injection in LLM-augmented SOC tools.
+        </p>
+        <p>
+          Alongside that I work as an <strong>AI Trainer and data labeler</strong> — authoring and
+          reviewing evaluation tasks for AI coding agents at AfterQuery and Revelo — which is where
+          a lot of my practical judgement about how these systems actually fail comes from.
+        </p>
+
+        <ul class="pills" aria-label="Focus areas">
+          <li>Network Security</li>
+          <li>SOC Operations</li>
+          <li>Detection Engineering</li>
+          <li>Ethical Hacking</li>
+          <li>LLM/AI Security</li>
+          <li>Python</li>
+        </ul>
+      </div>
+
+      <aside class="about-side reveal">
+        <div class="info-card">
+          <div class="info-row">
+            <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L2 8l10 5 10-5-10-5z"/><path d="M6 10.5V15c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></span>
+            
+            <span>BS Cybersecurity (2023-2027)</span>
+          </div>
+          <div class="info-row">
+            <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/><path d="M4 21h16"/></svg></span>
+            <span>MUET, Jamshoro</span>
+          </div>
+          <div class="info-row">
+            <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6.5-9 12-9 12s-9-5.5-9-12a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <span>Pakistan</span>
+          </div>
+          <div class="info-row">
+            <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>
+            <span>ashbalshaikh555@gmail.com</span>
+          </div>
+        </div>
+
+        <a class="link-row" href="https://github.com/SheikhAshbal" target="_blank" rel="noopener">
+          <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.74.5 12.02c0 5.1 3.29 9.42 7.86 10.95.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.78 2.71 1.27 3.37.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11 11 0 0 1 5.79 0c2.2-1.5 3.17-1.19 3.17-1.19.64 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.41-5.25 5.7.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.79.55A10.53 10.53 0 0 0 23.5 12.02C23.5 5.74 18.27.5 12 .5z"/></svg></span>SheikhAshbal
+        </a>
+        <a class="link-row" href="https://www.linkedin.com/in/ashbal-shaikh-041943293/" target="_blank" rel="noopener">
+          <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="7.5" y1="10" x2="7.5" y2="17"/><circle cx="7.5" cy="6.7" r="0.6" fill="currentColor" stroke="none"/><path d="M12 17v-4.5c0-1.4 1-2.5 2.3-2.5s2.2 1 2.2 2.5V17"/><line x1="12" y1="10" x2="12" y2="17"/></svg></span>Ashbal Shaikh
+        </a>
+        <a class="link-row" href="https://tryhackme.com/p/ashbalshaikh" target="_blank" rel="noopener">
+          <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M7 9l3 3-3 3"/><line x1="12" y1="15" x2="16" y2="15"/></svg></span>ashbalshaikh
+        </a>
+        <a class="link-row" href="https://learn.cylabacademy.org/profile" target="_blank" rel="noopener">
+          <span class="icon-chip" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span>Cylab Academy
+        </a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <p class="eyebrow reveal">// experience</p>
+    <h2 class="section-title reveal">Where I've worked</h2>
+
+    <ol class="timeline">
+
+      <li class="tl-item reveal">
+        <div class="tl-meta">
+          <p class="tl-org">AfterQuery</p>
+          <!-- [placeholder] add your real start/end dates -->
+          <p class="tl-date">[Month Year] – [Month Year / Present]</p>
+        </div>
+        <div class="tl-body">
+          <h3>AI Trainer &amp; Data Labeler</h3>
+          <p>
+            Author and reviewer of evaluation tasks for terminal-based AI coding agents. Wrote
+            tasks from scratch, reviewed other authors' submissions for correctness and
+            calibration, and built the Python security tooling that several tasks were based on.
+          </p>
+          <ul class="tl-points">
+            <li>Authored agent-evaluation tasks with verifiable pass/fail criteria</li>
+            <li>Reviewed and calibrated submissions across a task-authoring team</li>
+            <li>Built a log correlation engine (85+ tests) used as task material</li>
+          </ul>
+          <ul class="tech" aria-label="Tools">
+            <li>Python</li><li>pytest</li><li>Agent Evaluation</li><li>Technical Review</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item reveal">
+        <div class="tl-meta">
+          <p class="tl-org">Revelo</p>
+          <!-- [placeholder] add your real start/end dates -->
+          <p class="tl-date">[Month Year] – [Month Year / Present]</p>
+        </div>
+        <div class="tl-body">
+          <h3>AI Trainer &amp; Data Labeler</h3>
+          <p>
+            <!-- [placeholder] replace with a 2-3 line description of what you actually did here -->
+            [Describe the work — what kind of data or model you worked on, what you were
+            evaluating or labeling, and anything measurable about volume or quality.]
+          </p>
+          <ul class="tl-points">
+            <!-- [placeholder] 2-3 concrete bullets -->
+            <li>[Concrete responsibility]</li>
+            <li>[Concrete responsibility]</li>
+          </ul>
+          <ul class="tech" aria-label="Tools">
+            <li>[Tool]</li><li>[Tool]</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item reveal">
+        <div class="tl-meta">
+          <p class="tl-org">Black Byt3</p>
+          <span class="tl-type">Internship</span>
+          <p class="tl-date">Feb 2026 – May 2026 · 4 mos</p>
+          <p class="tl-loc">Islamabad, Pakistan · Remote</p>
+        </div>
+        <div class="tl-body">
+          <h3>Defensive Security Fellow</h3>
+          <p>
+            Completed an intensive Defensive Security &amp; SOC Fellowship covering core blue team
+            operations and hands-on security tooling.
+          </p>
+          <ul class="tl-points">
+            <li>Deployed and configured Wazuh SIEM for real-time log monitoring, alerting and threat detection</li>
+            <li>Built a SOAR pipeline integrating Wazuh, n8n and Discord for automated incident response workflows</li>
+            <li>Analyzed SalatStealer, a Golang-based infostealer — IOC extraction, behavior analysis and full MITRE ATT&amp;CK TTP mapping</li>
+            <li>Configured pfSense for network perimeter defense</li>
+            <li>Ran vulnerability assessments with OpenVAS against Metasploitable 2</li>
+            <li>Applied MITRE ATT&amp;CK and NIST frameworks across all practical tasks</li>
+          </ul>
+          <ul class="tech" aria-label="Tools">
+            <li>SIEM</li><li>Wazuh</li><li>Log Analysis</li><li>n8n</li><li>SOAR</li>
+            <li>Incident Response</li><li>pfSense</li><li>Malware Analysis</li><li>CTI</li><li>MITRE ATT&amp;CK</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl-item reveal">
+        <div class="tl-meta">
+          <p class="tl-org">CyberWarLab</p>
+          <span class="tl-type">Internship</span>
+          <p class="tl-date">Dec 2025 – Jan 2026 · 2 mos</p>
+          <p class="tl-loc">Remote</p>
+        </div>
+        <div class="tl-body">
+          <h3>Cybersecurity Intern</h3>
+          <p>
+            Completed hands-on labs and CTF challenges covering real-world cybersecurity scenarios
+            under active mentorship.
+          </p>
+          <ul class="tl-points">
+            <li>Exploited a Local File Inclusion (LFI) vulnerability to extract a private SSH key from a target system</li>
+            <li>Performed offline passphrase cracking using dictionary-based attacks to recover weak credentials</li>
+            <li>Authenticated to the target via SSH — a full attack chain from web vulnerability to system compromise</li>
+          </ul>
+          <ul class="tech" aria-label="Tools">
+            <li>Penetration Testing</li><li>Vulnerability Assessment</li><li>Offensive Security Basics</li>
+          </ul>
+        </div>
+      </li>
+
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section section-alt" id="projects">
+  <div class="wrap">
+    <p class="eyebrow reveal">// projects</p>
+    <h2 class="section-title reveal">Things I've built</h2>
+
+    <div class="proj-grid">
+
+      <article class="proj reveal">
+        <div class="proj-head">
+          <h3>Windows Persistence &amp; Suspicious Process Detector</h3>
+          <span class="badge badge-tests">311 tests · 87% coverage</span>
+        </div>
+        <p class="proj-tag">Persistence detection with forensic HTML reporting</p>
+        <p>
+          Scans registry run keys, scheduled tasks, startup folders, services and processes for persistence - then scores findings, 
+          extracts IOCs, caches VirusTotal lookups, and outputs a forensic HTML report with MITRE ATT&amp;CK mappings and per-finding 
+          remediation.
+        </p>
+        <ul class="tech" aria-label="Tech">
+          <li>Python</li><li>psutil</li><li>MITRE ATT&amp;CK</li>
+          <li>VirusTotal API</li><li>pytest</li><li>DFIR</li>
+        </ul>
+        <p class="proj-links">
+          <a href="https://github.com/SheikhAshbal/Windows-Persistence-Suspicious-Process-Detector" target="_blank" rel="noopener">Repository</a>
+        </p>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-head">
+          <h3>SOAR Automation Pipeline</h3>
+          <span class="badge">Black Byt3 Fellowship</span>
+        </div>
+        <p class="proj-tag">Wazuh + n8n + Discord</p>
+        <p>
+          Wires Wazuh SIEM alerts into an n8n workflow that triages the alert and pushes a
+          formatted notification straight into a SOC Discord channel — closing the gap between an
+          alert firing and an analyst actually seeing it, without a human in the loop for the
+          hand-off itself.
+        </p>
+        <ul class="tech" aria-label="Tech">
+          <li>Wazuh</li><li>n8n</li><li>SOAR</li><li>Discord API</li><li>Incident Response</li>
+        </ul>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-head">
+          <h3>Lightweight SIEM Lab</h3>
+          <span class="badge">Home lab</span>
+        </div>
+        <p class="proj-tag">ELK Stack, pfSense &amp; Snort</p>
+        <p>
+          A self-built detection lab pairing ELK for log aggregation and search with pfSense as the
+          network perimeter firewall and Snort running as IDS/IPS in front of it — built to
+          practice SOC Level-1 alert triage against real traffic instead of static log samples.
+        </p>
+        <ul class="tech" aria-label="Tech">
+          <li>ELK Stack</li><li>pfSense</li><li>Snort</li><li>IDS/IPS</li><li>SOC Triage</li>
+        </ul>
+      </article>
+
+
+      <article class="proj reveal">
+        <div class="proj-head">
+          <h3>Python Keylogger — Attacker Tradecraft Study</h3>
+          <span class="badge">Tradecraft research</span>
+        </div>
+        <p class="proj-tag">Offensive tooling built to inform detection logic</p>
+        <p>
+          Built as an attacker-tradecraft study — captures per-window keystrokes, encrypts with Fernet/AES-128, and exfiltrates over 
+          Gmail SMTP. Every step mapped to MITRE ATT&amp;CK (T1056.001, T1020, T1041, T1027) to derive detection logic.
+        </p>
+        <ul class="tech" aria-label="Tech">
+          <li>Python</li><li>Cryptography (Fernet/AES-128)</li><li>MITRE ATT&amp;CK</li><li>Malware Analysis</li>
+        </ul>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-head">
+          <h3>RedAgent</h3>
+        </div>
+        <p class="proj-tag">Automated AI red-teaming platform</p>
+        <p>
+          Four attack modules mapped to the OWASP LLM Top 10 and MITRE ATLAS, running through a
+          universal adapter that targets Groq, OpenAI, Anthropic or local Ollama models. Results
+          are scored LLM-as-judge, stored as scan history, and exported as a formatted report from
+          a React interface.
+        </p>
+        <ul class="tech" aria-label="Tech">
+          <li>Python</li><li>React</li><li>LLM Red-Teaming</li>
+          <li>OWASP LLM Top 10</li><li>MITRE ATLAS</li>
+        </ul>
+        <p class="proj-links">
+          <!-- [placeholder] confirm the exact repo slug -->
+          <a href="https://github.com/SheikhAshbal?tab=repositories" target="_blank" rel="noopener">Repository</a>
+        </p>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-head">
+          <h3>AgentShield</h3>
+        </div>
+        <p class="proj-tag">Defense firewall for LLM agents</p>
+        <p>
+          Three enforcement layers — input filter, tool guard and conversation guard — behind a
+          single FastAPI endpoint, so an agent can be put behind it without changing its own code.
+        </p>
+        <ul class="tech" aria-label="Tech">
+          <li>Python</li><li>FastAPI</li><li>AI Defense</li>
+        </ul>
+        <p class="proj-links">
+          <!-- [placeholder] confirm the exact repo slug -->
+          <a href="https://github.com/SheikhAshbal?tab=repositories" target="_blank" rel="noopener">Repository</a>
+        </p>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj-head">
+          <h3>ProvSOC</h3>
+          <span class="badge">Final-year project · research</span>
+        </div>
+        <p class="proj-tag">Provenance-aware defense against log-substrate prompt injection</p>
+        <p>
+          Defends LLM-augmented SOC tools against log-substrate prompt injection — parses real attack logs, trust-tags each field 
+          by who could have controlled it, and gates the model's verdict behind a deterministic audit layer. Validated on 2,000+ 
+          labeled events; reproduced a malicious-to-benign flip on Llama 3.1 8B while Claude Sonnet held — a cross-model robustness 
+          contrast anchoring the research.
+        </p>
+        <ul class="tech" aria-label="Tech">
+          <li>Python</li><li>LLM Security</li><li>Log Analysis</li>
+          <li>FastAPI</li><li>Ollama</li><li>Research</li>
+        </ul>
+        <p class="proj-links">
+          <!-- [placeholder] repo is currently private — flip to public or remove this link -->
+          <a href="https://github.com/SheikhAshbal/ProvSOC" target="_blank" rel="noopener">Repository</a>
+          <span class="private">Private — available on request</span>
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <p class="eyebrow reveal">// skills</p>
+    <h2 class="section-title reveal">What I work with</h2>
+
+    <div class="skill-grid">
+      <div class="skill reveal">
+        <h3>Security Operations</h3>
+        <ul class="pills pills-sm">
+          <li>SOC Workflows</li><li>Log Analysis</li><li>Threat Detection</li>
+          <li>Incident Response</li><li>Wazuh</li><li>ELK Stack</li>
+          <li>SOAR (n8n)</li><li>MITRE ATT&amp;CK</li><li>NIST Framework</li>
+        </ul>
+      </div>
+
+      <div class="skill reveal">
+        <h3>Detection &amp; Forensics</h3>
+        <ul class="pills pills-sm">
+          <li>Persistence Detection</li><li>Process Analysis</li><li>IOC Extraction</li>
+          <li>Log Correlation</li><li>Malware Analysis</li><li>Windows Internals</li>
+        </ul>
+      </div>
+
+      <div class="skill reveal">
+        <h3>AI &amp; LLM Security</h3>
+        <ul class="pills pills-sm">
+          <li>Prompt Injection Defense</li><li>LLM Red-Teaming</li><li>OWASP LLM Top 10</li>
+          <li>MITRE ATLAS</li><li>LLM-as-Judge Evaluation</li>
+        </ul>
+      </div>
+
+      <div class="skill reveal">
+        <h3>Offensive Security</h3>
+        <ul class="pills pills-sm">
+          <li>Ethical Hacking</li><li>Web Exploitation</li><li>LFI Exploitation</li>
+          <li>Password Cracking</li><li>Nmap</li><li>Burp Suite</li><li>Nikto</li><li>OpenVAS</li>
+        </ul>
+      </div>
+
+      <div class="skill reveal">
+        <h3>Networking &amp; Perimeter Defense</h3>
+        <ul class="pills pills-sm">
+          <li>Network Security</li><li>TCP/IP</li><li>Packet Analysis</li>
+          <li>Wireshark</li><li>pfSense</li><li>Snort (IDS/IPS)</li>
+        </ul>
+      </div>
+
+      <div class="skill reveal">
+        <h3>Engineering</h3>
+        <ul class="pills pills-sm">
+          <li>Python</li><li>FastAPI</li><li>pytest</li><li>React</li>
+          <li>Cryptography (Fernet/AES)</li><li>Linux / WSL</li><li>Git</li><li>YAML</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTS ============ -->
+<section class="section section-alt" id="certs">
+  <div class="wrap">
+    <p class="eyebrow reveal">// certifications</p>
+    <h2 class="section-title reveal">Certifications &amp; Training</h2>
+
+    <div class="cert-grid">
+
+      <a class="cert reveal" href="https://www.credly.com/badges/68636a60-8862-48ff-92cb-a5b48298d2d5/public_url" target="_blank" rel="noopener">
+        <div class="cert-head">
+          <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span>
+          <h3>Google Cybersecurity Professional Certificate</h3>
+        </div>
+        <p class="cert-issuer">Coursera</p>
+        <span class="cert-date">Nov 2025</span>
+      </a>
+
+      <a class="cert reveal" href="https://www.credly.com/earner/earned/badge/6b60af5c-c80b-423a-8606-00f8d3ebffef" target="_blank" rel="noopener">
+        <div class="cert-head">
+          <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3L2 8l10 5 10-5-10-5z"/><path d="M6 10.5V15c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/></svg></span>
+          <h3>Google Data Analytics Professional</h3>
+        </div>
+        <p class="cert-issuer">Coursera</p>
+        <span class="cert-date">Aug 2026</span>
+      </a>
+
+      <a class="cert reveal" href="https://www.credly.com/earner/earned/badge/5fa6177e-cda9-428a-932b-d5704f3d0c69" target="_blank" rel="noopener">
+        <div class="cert-head">
+          <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg></span>
+          <h3>Google AI Essentials</h3>
+        </div>
+        <p class="cert-issuer">Coursera</p>
+        <span class="cert-date">Dec 2025</span>
+      </a>
+
+      <a class="cert reveal" href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-S1VLWK1OJF.pdf" target="_blank" rel="noopener">
+        <div class="cert-head">
+          <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3v18"/><path d="M5 4h13l-3 4 3 4H5"/></svg></span>
+          <h3>Advent of Cyber 2025</h3>
+        </div>
+        <p class="cert-issuer">TryHackMe</p>
+        <span class="cert-date">Dec 2025 · Expires Dec 2028</span>
+      </a>
+
+      <a class="cert reveal" href="https://tryhackme.com/certificate/THM-KPQSSBA19G" target="_blank" rel="noopener">
+        <div class="cert-head">
+          <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span>
+          <h3>Cyber Security 101 Certificate</h3>
+        </div>
+        <p class="cert-issuer">TryHackMe</p>
+        <span class="cert-date">Dec 2025 · Expires Dec 2028</span>
+      </a>
+
+      <a class="cert reveal" href="https://labs.cyberwarfare.live/credential/achievement/690b07ef6eb1d1dee76310f3" target="_blank" rel="noopener">
+        <div class="cert-head">
+          <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6l7-3z"/><path d="M9.5 12l1.8 1.8L15 10"/></svg></span>
+          <h3>Certified Cyber Security Analyst (C3SA)</h3>
+        </div>
+        <p class="cert-issuer">CyberWarFare Labs</p>
+        <span class="cert-date">Nov 2025</span>
+      </a>
+
+      <a class="cert reveal" href="https://www.credly.com/badges/a2ab2342-42c3-4066-9140-63ae300751a1/public_url" target="_blank" rel="noopener">
+        <div class="cert-head">
+          <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="19" r="2"/><path d="M5 8v3a4 4 0 0 0 4 4h1"/><path d="M19 8v3a4 4 0 0 1-4 4h-1"/></svg></span>
+          <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+        </div>
+        <p class="cert-issuer">Cisco Networking Academy</p>
+        <span class="cert-date">Nov 2025</span>
+      </a>
+
+      <a class="cert reveal" href="https://www.credly.com/earner/earned/badge/4d1350fb-3ee0-4f5a-a132-d92f3746fa19" target="_blank" rel="noopener">
+        <div class="cert-head">
+          <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="19" r="2"/><path d="M5 8v3a4 4 0 0 0 4 4h1"/><path d="M19 8v3a4 4 0 0 1-4 4h-1"/></svg></span>
+          <h3>CCNA: Introduction to Networks</h3>
+        </div>
+        <p class="cert-issuer">Cisco</p>
+        <span class="cert-date">Mar 2025</span>
+      </a>
+
+      <a class="cert reveal" href="https://www.credly.com/badges/eea3fa86-61a9-4796-bdfe-b79f304a27d2/linked_in_profile" target="_blank" rel="noopener">
+        <div class="cert-head">
+          <span class="cert-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="19" r="2"/><path d="M5 8v3a4 4 0 0 0 4 4h1"/><path d="M19 8v3a4 4 0 0 1-4 4h-1"/></svg></span>
+          <h3>Networking Basics</h3>
+        </div>
+        <p class="cert-issuer">Cisco</p>
+        <span class="cert-date">Apr 2024</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+<!-- ============ BLOG ============ -->
+<section class="section" id="blog">
+  <div class="wrap">
+    <p class="eyebrow reveal">// blog</p>
+    <h2 class="section-title reveal">Writing</h2>
+
+    <div class="blog-grid">
+
+      <a class="blog-card reveal" href="https://medium.com/@ashbalshaikh555/oski-threat-intel-lab-cyberdefenders" target="_blank" rel="noopener">
+        <div class="blog-card-body">
+          <p class="blog-meta"><span class="blog-platform">Medium</span><span class="blog-date">May 25, 2025</span></p>
+          <h3>OSKI Threat Intel Lab — CyberDefenders</h3>
+          <p class="blog-category"><span class="badge-sm">Threat Intel</span></p>
+          <p class="blog-excerpt">Walkthrough of the OSKI infostealer lab — IOC extraction, malware behavior analysis and threat intelligence triage on a real-world sample.</p>
+        </div>
+        <div class="blog-card-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="7"/>
+            <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/>
+            <line x1="12" y1="2" x2="12" y2="5"/>
+            <line x1="12" y1="19" x2="12" y2="22"/>
+            <line x1="2" y1="12" x2="5" y2="12"/>
+            <line x1="19" y1="12" x2="22" y2="12"/>
+          </svg>
+        </div>
+      </a>
+
+      <a class="blog-card reveal" href="https://medium.com/@ashbalshaikh555/how-i-uncovered-a-sneaky-cyberattack-in-network-traffic-webstrike-lab-cyberdefenders" target="_blank" rel="noopener">
+        <div class="blog-card-body">
+          <p class="blog-meta"><span class="blog-platform">Medium</span><span class="blog-date">May 25, 2025</span></p>
+          <h3>How I Uncovered a Sneaky Cyberattack in Network Traffic (WebStrike Lab — CyberDefenders)</h3>
+          <p class="blog-category"><span class="badge-sm">Network Forensics</span></p>
+          <p class="blog-excerpt">Full attack chain reconstruction — Initial Access, Execution, Persistence, C2 and Exfiltration — from raw network traffic in the WebStrike lab.</p>
+        </div>
+        <div class="blog-card-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="7"/>
+            <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/>
+            <line x1="12" y1="2" x2="12" y2="5"/>
+            <line x1="12" y1="19" x2="12" y2="22"/>
+            <line x1="2" y1="12" x2="5" y2="12"/>
+            <line x1="19" y1="12" x2="22" y2="12"/>
+          </svg>
+        </div>
+      </a>
+
+      <a class="blog-card blog-card-more reveal" href="https://medium.com/@ashbalshaikh555" target="_blank" rel="noopener">
+        <div class="blog-card-body">
+          <p class="blog-meta"><span class="blog-platform">Medium</span></p>
+          <h3>More on Medium</h3>
+          <p class="blog-excerpt">CTF writeups, lab walkthroughs and security research notes — all published under @ashbalshaikh555.</p>
+        </div>
+        <div class="blog-card-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="7"/>
+            <circle cx="12" cy="12" r="1.5" fill="currentColor" stroke="none"/>
+            <line x1="12" y1="2" x2="12" y2="5"/>
+            <line x1="12" y1="19" x2="12" y2="22"/>
+            <line x1="2" y1="12" x2="5" y2="12"/>
+            <line x1="19" y1="12" x2="22" y2="12"/>
+          </svg>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS & CTF (no nav link, sits before Contact) ============ -->
+<section class="section section-alt" id="achievements">
+  <div class="wrap">
+    <p class="eyebrow reveal">// achievements</p>
+    <h2 class="section-title reveal">Achievements &amp; CTF</h2>
+
+    <div class="achv-grid">
+      <article class="achv-card reveal">
+        <p class="achv-rank">1st</p>
+        <h3 class="achv-title">The Cyber Nexus CTF</h3>
+        <p class="achv-org">Cyber Security Society – MUET &amp; Skeler Security</p>
+        <p class="achv-desc">Cryptography, Forensics, Wireshark, Reverse Engineering, Web Exploitation</p>
+      </article>
+
+      <article class="achv-card reveal">
+        <p class="achv-rank">6th</p>
+        <h3 class="achv-title">NINEBYTE CTF</h3>
+        <p class="achv-org">Solo entry</p>
+        <p class="achv-desc">Placed 6th competing individually against team entries</p>
+      </article>
+
+      <article class="achv-card reveal">
+        <p class="achv-rank">Top 5</p>
+        <h3 class="achv-title">Advanced Cybersecurity Training</h3>
+        <p class="achv-org">Ignite / Bahria University</p>
+        <p class="achv-desc">Selected after competitive CTF qualifying rounds</p>
+      </article>
+
+      <article class="achv-card reveal">
+        <p class="achv-rank">1st</p>
+        <h3 class="achv-title">AI Security &amp; Red Teaming Bootcamp</h3>
+        <p class="achv-org">Black Byt3</p>
+        <p class="achv-desc">Top performer of the cohort — awarded a PentesterLab voucher</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <p class="eyebrow reveal">// contact</p>
+    <h2 class="section-title reveal">Get in touch</h2>
+    <p class="contact-lede reveal">
+      Open to SOC, detection engineering and AI security roles - and always up for a
+      conversation about how security tooling breaks under adversarial input. I'm always open to new opportunities and challenges in cybersecurity.
+    </p>
+
+    <div class="contact-grid">
+      <!-- [placeholder] create a free Formspree form and paste its endpoint into data-endpoint -->
+      <div class="contact-form reveal" data-endpoint="https://formspree.io/f/YOUR_FORM_ID">
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="cf-email">Email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="cf-msg">Message</label>
+          <textarea id="cf-msg" name="message" rows="5" required></textarea>
+        </div>
+        <button class="btn btn-primary" id="cf-send" type="button">Send message</button>
+        <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+      </div>
+
+      
+      <div class="social-links">
+        <a class="social-link" href="mailto:ashbalshaikh555@gmail.com" style="--sc:#22c55e">
+          <span class="social-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg></span>
+          <span class="social-label">Email: ashbalshaikh555@gmail.com</span>
+        </a>
+        <a class="social-link" href="https://www.linkedin.com/in/ashbal-shaikh-041943293/" target="_blank" rel="noopener" style="--sc:#0ea5e9">
+          <span class="social-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><line x1="7.5" y1="10" x2="7.5" y2="17"/><circle cx="7.5" cy="6.7" r="0.6" fill="currentColor" stroke="none"/><path d="M12 17v-4.5c0-1.4 1-2.5 2.3-2.5s2.2 1 2.2 2.5V17"/><line x1="12" y1="10" x2="12" y2="17"/></svg></span>
+          <span class="social-label">LinkedIn: Ashbal Shaikh</span>
+        </a>
+        <a class="social-link" href="https://github.com/SheikhAshbal" target="_blank" rel="noopener" style="--sc:#e2e8f0">
+          <span class="social-icon-wrap"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.5 5.74.5 12.02c0 5.1 3.29 9.42 7.86 10.95.57.1.79-.25.79-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.2 1.77 1.2 1.03 1.78 2.71 1.27 3.37.97.1-.75.4-1.27.73-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.19a11 11 0 0 1 5.79 0c2.2-1.5 3.17-1.19 3.17-1.19.64 1.59.24 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.41-5.25 5.7.41.36.78 1.07.78 2.16 0 1.56-.01 2.82-.01 3.2 0 .31.21.66.79.55A10.53 10.53 0 0 0 23.5 12.02C23.5 5.74 18.27.5 12 .5z"/></svg></span>
+          <span class="social-label">GitHub: @SheikhAshbal</span>
+        </a>
+        <a class="social-link" href="https://discord.com/users/ashbal_shaikh" target="_blank" rel="noopener" style="--sc:#818cf8">
+          <span class="social-icon-wrap"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028 14.09 14.09 0 0 0 1.226-1.994.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg></span>
+          <span class="social-label">Discord: @ashbal_shaikh</span>
+        </a>
+        <a class="social-link" href="https://medium.com/@ashbalshaikh555" target="_blank" rel="noopener" style="--sc:#fb923c">
+          <span class="social-icon-wrap"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.54 12a6.8 6.8 0 0 1-6.77 6.82A6.8 6.8 0 0 1 0 12a6.8 6.8 0 0 1 6.77-6.82A6.8 6.8 0 0 1 13.54 12zm7.42 0c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z"/></svg></span>
+          <span class="social-label">Medium: @ashbalshaikh555</span>
+        </a>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p class="footer-mark"><span aria-hidden="true">&gt;_</span> Ashbal Shaikh — security engineering</p>
+    <p class="footer-copy">© <span id="year">2026</span> · Jamshoro, Pakistan</p>
+  </div>
+</footer>
+
+<canvas id="cursor-canvas" aria-hidden="true"></canvas>
+<script src="script.js"></script>
+</body>
+</html>
